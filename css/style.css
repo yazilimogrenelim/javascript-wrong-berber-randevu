@@ -1,0 +1,470 @@
+/* =====================================================
+   USTA MAKAS - STİLLER
+   ===================================================== */
+:root {
+  --dark: #16181d;
+  --dark-2: #22252c;
+  --accent: #e4a43c;
+  --accent-dark: #c4861f;
+  --bg: #f4f1ec;
+  --white: #ffffff;
+  --text: #22252c;
+  --muted: #6c6f76;
+  --border: #e3ddd3;
+  --danger: #d0453a;
+  --success: #2f9e6b;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.empty-text {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ---------- TOPBAR ---------- */
+.topbar {
+  background-color: var(--dark);
+  color: var(--white);
+  padding: 18px 0;
+  border-bottom: 4px solid var(--accent);
+}
+
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: "Oswald", Impact, sans-serif;
+  font-size: 1.7rem;
+  letter-spacing: 2px;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.topbar-info {
+  color: #b9bcc4;
+  font-size: 0.9rem;
+}
+
+.topbar-count strong {
+  background-color: var(--accent);
+  color: var(--dark);
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+/* ---------- LAYOUT ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  padding: 32px 0 60px;
+  align-items: start;
+}
+
+.panel {
+  background-color: var(--white);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(22, 24, 29, 0.06);
+}
+
+.panel h1,
+.panel h2 {
+  font-family: "Oswald", Impact, sans-serif;
+  font-weight: 600;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.booking-panel {
+  grid-row: span 2;
+}
+
+.booking-panel h2 {
+  margin-bottom: 16px;
+}
+
+.appointments-panel h2 {
+  margin-bottom: 14px;
+}
+
+/* ---------- HİZMETLER ---------- */
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.search {
+  flex: 1;
+  max-width: 280px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filter-btn.active {
+  background-color: var(--dark);
+  color: var(--white);
+  border-color: var(--dark);
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.service-card {
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+}
+
+.service-card.selected {
+  border-color: var(--accent);
+  background-color: #fdf6ea;
+}
+
+.service-card h3 {
+  font-size: 1.05rem;
+  margin-top: 8px;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.tag-sac {
+  background-color: #e8eefc;
+  color: #3653a8;
+}
+
+.tag-sakal {
+  background-color: #fbeadf;
+  color: #a4521e;
+}
+
+.tag-bakim {
+  background-color: #e3f4ec;
+  color: #23784f;
+}
+
+.service-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.select-btn {
+  padding: 7px 18px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--dark);
+  color: var(--white);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.service-card.selected .select-btn {
+  background-color: var(--danger);
+}
+
+/* ---------- ÖZET ---------- */
+.summary {
+  background-color: #faf7f2;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.summary-list {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.summary-list li,
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 0.93rem;
+}
+
+.summary-list li {
+  border-bottom: 1px solid var(--border);
+}
+
+.summary-row.total {
+  border-top: 2px solid var(--dark);
+  margin-top: 6px;
+  padding-top: 10px;
+  font-size: 1.1rem;
+}
+
+.summary-row.total strong {
+  color: var(--accent-dark);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.check input {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- FORM ---------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.field label,
+.field-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.field input,
+.field select {
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.field input:focus,
+.field select:focus,
+.search:focus {
+  outline: 2px solid var(--accent);
+  border-color: transparent;
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.slots .empty-text {
+  grid-column: 1 / -1;
+}
+
+.slot {
+  padding: 8px 0;
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.slot:hover {
+  border-color: var(--accent);
+}
+
+.slot.active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.slot:disabled {
+  background-color: #eeeae4;
+  color: #b0aaa1;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.form-error {
+  color: var(--danger);
+  font-size: 0.88rem;
+  min-height: 1.2em;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--accent);
+  color: var(--dark);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-dark);
+}
+
+/* ---------- RANDEVULARIM ---------- */
+.appointment-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.appointment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-left: 4px solid var(--success);
+  background-color: #f6faf8;
+  border-radius: 10px;
+}
+
+.appointment-date {
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.btn-cancel {
+  padding: 7px 14px;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  background-color: transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-cancel:hover {
+  background-color: var(--danger);
+  color: var(--white);
+}
+
+/* ---------- TOAST ---------- */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 120px);
+  background-color: var(--dark);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 999px;
+  transition: transform 0.3s;
+  z-index: 100;
+}
+
+.toast.show {
+  transform: translate(-50%, 0);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-panel {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .service-list {
+    grid-template-columns: 1fr;
+  }
+
+  .slots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .topbar-info {
+    display: none;
+  }
+}

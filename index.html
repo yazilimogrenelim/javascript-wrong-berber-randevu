@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usta Makas | Online Randevu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js"></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">USTA<span>MAKAS</span></a>
+      <p class="topbar-info">Her gün 09:00 - 18:00 · Kadıköy</p>
+      <p class="topbar-count">Randevularım: <strong id="appointmentCount">0</strong></p>
+    </div>
+  </header>
+
+  <main class="container layout">
+
+    <!-- ============ SOL: HİZMETLER ============ -->
+    <section class="panel services-panel">
+      <div class="panel-head">
+        <h1>1. Hizmet Seç</h1>
+        <input type="search" id="searchInput" class="search" placeholder="Hizmet ara... (ör. sakal)">
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-category="tumu">Tümü</button>
+        <button class="filter-btn" data-category="sac">Saç</button>
+        <button class="filter-btn" data-category="Sakal">Sakal</button>
+        <button class="filter-btn" data-category="bakim">Bakım</button>
+      </div>
+
+      <div class="service-list" id="serviceList">
+        <!-- Hizmet kartları JavaScript ile buraya eklenir -->
+      </div>
+      <p class="empty-text hidden" id="noResult">Aramana uygun hizmet bulunamadı.</p>
+    </section>
+
+    <!-- ============ SAĞ: RANDEVU FORMU ============ -->
+    <aside class="panel booking-panel">
+      <h2>2. Randevu Bilgileri</h2>
+
+      <div class="summary" id="summary">
+        <p class="empty-text" id="emptySummary">Henüz hizmet seçmedin.</p>
+        <ul class="summary-list" id="summaryList"></ul>
+        <div class="summary-row">
+          <span>Toplam süre</span>
+          <strong id="totalDuration">0 dk</strong>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="studentDiscount">
+          Öğrenciyim (%15 indirim)
+        </label>
+        <div class="summary-row">
+          <span>İndirim</span>
+          <strong id="discountAmount">0 TL</strong>
+        </div>
+        <div class="summary-row total">
+          <span>Ödenecek tutar</span>
+          <strong id="totalPrice">0 TL</strong>
+        </div>
+      </div>
+
+      <form id="bookingForm" novalidate>
+        <div class="field">
+          <label for="barber">Berber</label>
+          <select id="barber"></select>
+        </div>
+
+        <div class="field">
+          <label for="date">Tarih</label>
+          <input type="date" id="date">
+        </div>
+
+        <div class="field">
+          <span class="field-label">Saat</span>
+          <div class="slots" id="slots">
+            <p class="empty-text">Saatleri görmek için tarih seç.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="customerName">Ad Soyad</label>
+          <input type="text" id="customerName" placeholder="Ör. Mehmet Kaya">
+        </div>
+
+        <div class="field">
+          <label for="phone">Telefon</label>
+          <input type="tel" id="phone" placeholder="05xxxxxxxxx">
+        </div>
+
+        <p class="form-error" id="formError"></p>
+        <button type="submit" class="btn-primary">Randevuyu Oluştur</button>
+      </form>
+    </aside>
+
+    <!-- ============ ALT: RANDEVULARIM ============ -->
+    <section class="panel appointments-panel">
+      <h2>Randevularım</h2>
+      <p class="empty-text" id="emptyAppointments">Henüz randevun yok.</p>
+      <ul class="appointment-list" id="appointmentList"></ul>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+</body>
+</html>
