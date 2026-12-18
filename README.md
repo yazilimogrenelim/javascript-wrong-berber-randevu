@@ -21,6 +21,10 @@ Hataları düzelttiğinde uygulaman **birebir bu görüntülere** benzemeli ve b
 
 ![Olması gereken hâli](onizleme/olmasi-gereken.jpg)
 
+### Mobil, 390px (olması gereken)
+
+<img src="onizleme/olmasi-gereken-mobil.jpg" alt="Olması gereken mobil görünüm" width="300">
+
 ### Şu anki hatalı hâli
 
 Hizmetler gelmiyor, berber listesi boş, hiçbir buton çalışmıyor:
