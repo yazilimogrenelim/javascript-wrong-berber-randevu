@@ -11,15 +11,21 @@ Bu hafta sonu ödevinin iki aşaması var:
 
 ---
 
-## Önizleme
+## Önizleme — Uygulamanın hatasız hâli nasıl olmalı?
 
-**Şu anki (hatalı) hâli:** Hizmetler gelmiyor, berber listesi boş, hiçbir buton çalışmıyor.
+Hataları düzelttiğinde uygulaman **birebir bu görüntülere** benzemeli ve böyle çalışmalı.
 
-![Hatalı hâli](onizleme/hatali.jpg)
+### Masaüstü (olması gereken)
 
-**Düzeltildikten sonra olması gereken hâli:**
+Üç hizmet seçilmiş, öğrenci indirimi işaretlenmiş, tarih ve saat seçilmiş, altta daha önce oluşturulmuş bir randevu var. 10:00 saati o randevu yüzünden dolu (üstü çizili):
 
 ![Olması gereken hâli](onizleme/olmasi-gereken.jpg)
+
+### Şu anki hatalı hâli
+
+Hizmetler gelmiyor, berber listesi boş, hiçbir buton çalışmıyor:
+
+![Hatalı hâli](onizleme/hatali.jpg)
 
 ---
 
@@ -79,7 +85,7 @@ javascript-wrong-berber-randevu/
 1. Projeyi indir:
 
    ```bash
-   git clone https://github.com/goknurgurz/javascript-wrong-berber-randevu.git
+   git clone https://github.com/yazilimogrenelim/javascript-wrong-berber-randevu.git
    ```
 
 2. Klasörü **VS Code** ile aç ve `index.html` dosyasını **Live Server** ile çalıştır.
